@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Awoo% Random Flea Order</title>
+    <link rel="stylesheet" href="/stylesheet.css">
+    <link rel="stylesheet" href="/silksong-stylesheet.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/flea/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/flea/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/flea/favicon-16x16.png">
+    <link rel="manifest" href="/favicon/flea/site.webmanifest">
+    <meta name="description" content="Randomly generate splits for Awoo% Random Flea Order runs!">
+    <!-- for discord embeds-->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Awoo% Random Flea Order" />
+<meta property="og:description" content="Randomly generate splits forAwoo% Random Flea Order!" />
+<meta property="og:url" content="https://www.smallhomothetyorganization.org/silksong/awoo/randomfleaorder" />
+<meta property="og:image" itemprop="image primaryImageOfPage" content="https://www.smallhomothetyorganization.org/images/flea_awoo.gif" />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+      <style media="screen">
+    .certificate h2 {
+      font-size: 22px;
+      font-family: "Playpen Sans", sans-serif;
+    }
+
+    h3 {
+      font-size: 18px;
+      font-family: "Playpen Sans", sans-serif;
+    }
+
+    .list-button {
+      font-family: "Josefin Sans", sans-serif;
+      font-size: 30px;
+      color: #e4105a;
+      background-color: #ddd;
+      padding: 10px;
+      border-radius: 30px;
+    }
+
+    .upside-down {
+        transform: scaleY(-1);
+    }
+
+    .rightside-up {
+      transform: scaleY(1);
+    }
+
+    #namelabel {
+  font-size: 18px;
+  font-family: "Playpen Sans", sans-serif;
+}
+
+#pronounlabel {
+  font-size: 18px;
+  font-family: "Playpen Sans", sans-serif;
+}
+
+#foodlabel {
+  font-size: 18px;
+  font-family: "Playpen Sans", sans-serif;
+}
+
+#personalitylabel {
+  font-size: 18px;
+  font-family: "Playpen Sans", sans-serif;
+}
+
+#congrats {
+  font-size: 18px;
+  font-family: "Playpen Sans", sans-serif;
+}
+
+.byebye-button {
+  display:none;
+}
+  </style>
+  </head>
+  <body>
+    <script>
+      $(document).ready(function(){
+          $("#navbar").load("/silksong/nav.html");
+      });
+    </script>
+    <div id="navbar">
+    </div>
+  <div class="subnavmenu">
+    <button class="submenubtn" onclick="location.href='/silksong/awoo'"><a href="/silksong/awoo">Awoo</a></button>
+    <button class="submenubtn" onclick="location.href='/silksong/awoo/randomfleaorder'"><a href="/silksong/awoo/randomfleaorder">Awoo% Random Flea Order</a> </button>
+  </div>
+    <div id="main-container">
+    <h1 id="header">Awoo% Random Flea Order</h1>
+    <div id="body">
+      <p>Awoo% is a category where you free all of the fluffy little fleas in Silksong awooooo!!!! Awoo% Random Flea Order puts a twist on the category by making you save all of the fleas in a random order!  This is a fun way to play the category both by yourself and as a race with friends!</p>
+      <div>
+        <button class="list-button" id="grubSplitGenerator" onclick="generateSplits()">Generate Splits!</button>
+        <button class="list-button byebye-button" id="downloadButton" onclick="downloadFile()">Download</button>
+      </div>
+      <div>
+        <input type="checkbox" id="numberedSplits" name="numbered">
+        <label for="numbered"> Numbered Splits</label><br>
+      </div>
+      <div id="listDiv" style="visibility: hidden;">
+        <h3>Here is the order that you got!</h3>
+        <div style="border: 2px solid black; width: 375px; height: 375px; overflow-y: scroll; margin: auto;">
+          <ul id="grubList"></ul>
+        </div>
+      </div>
+      <script src="/scripts/randomfleaorder.js"></script>
+      </div>
+    </div>
+    <script>
+      $(document).ready(function(){
+          $("#footer").load("/footer.html");
+      });
+   </script>
+  <div id="footer"> </div>
+  </body>
+</html>
