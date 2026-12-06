@@ -110,7 +110,7 @@ function generateSplits() {
         if (split[0] == "Collector Grubs") {
           position += 2
         }
-        const splitName = xml.numbered ? `(${position}/46) ${split[0]}` : split[0]
+        const splitName = xml.numbered ? `(${position}/30) ${split[0]}` : split[0]
 
         xml.data +=
         `    <Segment>
