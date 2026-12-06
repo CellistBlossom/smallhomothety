@@ -96,12 +96,11 @@ function generateSplits() {
     let autoSplitXML =
 `  </Segments>
   <AutoSplitterSettings>
-    <Ordered>True</Ordered>
-    <AutosplitEndRuns>True</AutosplitEndRuns>
-    <AutosplitStartRuns>
-    </AutosplitStartRuns>
-    <Splits>\n`
-
+    <Version>1.0</Version>
+    <CustomSettings>
+      <Setting id="script_name" type="string" value="silksong_autosplit_wasm"/>
+      <Setting id="splits" type="list">
+        <Setting type="string" value="StartNewGame"/>\n`
       let grubSplitsCopy = JSON.parse(JSON.stringify(grubSplits))
       let position = 0
       while (grubSplitsCopy.length > 0) {
@@ -125,7 +124,7 @@ function generateSplits() {
     </Segment>\n`
 
         autoSplitXML +=
-        `      <Split>${split[1]}</Split>\n`
+        `        <Setting type="string" value="${split[1]}"/>\n`
 
         const p = document.createElement('p')
         p.innerText = splitName
@@ -144,8 +143,9 @@ function generateSplits() {
         <BestSegmentTime></BestSegmentTime>
         <SegmentHistory></SegmentHistory>
         </Segment>\n`+ autoSplitXML +
-      `      <Split>EggofFlealia</Split>
-    </Splits>
+      `        <Setting type="string" value="EggofFlealia"/>
+      </Setting>
+    </CustomSettings>
   </AutoSplitterSettings>
 </Run>`
     genSplitsButton.innerHTML = "Regenerate Splits!"
